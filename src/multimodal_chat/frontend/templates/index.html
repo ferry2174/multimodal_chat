@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YUHE Human-AI Interaction</title>
+    <script src="/static/app.js"></script>
+    <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+    <div class="video-container">
+        <div class="start-button" id="startButton"></div>
+        <div class="status-indicator"></div>
+        <video id="userVideo" muted playsinline webkit-playsinline></video>
+        <canvas id="faceCanvas"></canvas>
+        <div id="subtitle" class="subtitle"></div>
+    </div>
+
+    <script>
+        window.onload = function() {
+            const multimodal_chatApp = new YuheApp(); 
+            multimodal_chatApp.init()
+        }
+    </script>
+</body>
+</html>

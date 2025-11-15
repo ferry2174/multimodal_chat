@@ -1,0 +1,83 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.video-container {
+    position: relative; 
+    width: 100vw; /* Use viewport width */ 
+    height: 100vh; /* Maintain 16:9 aspect ratio */ 
+    background: black; 
+    border: 2px solid #ccc; 
+    border-radius: 8px; 
+    overflow: hidden; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+}
+.start-button { 
+    width: clamp(30px, 20vw, 100px); 
+    height: clamp(30px, 20vw, 100px); 
+    background: white; 
+    border-radius: 50%; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    cursor: pointer; 
+    position: absolute; 
+    z-index: 1; 
+} 
+.start-button::before { 
+    content: ''; 
+    width: 0; 
+    height: 0; 
+    border-left: clamp(9px, 6vw, 30px)  solid black; 
+    border-top: clamp(4.5px, 3vw, 15px) solid transparent; 
+    border-bottom: clamp(4.5px, 3vw, 15px) solid transparent; 
+}
+video {
+    width: 100%;
+    height: 100%;
+    transform: scaleX(-1);
+}
+.status-indicator {
+    position: absolute;
+    z-index: 10;
+    top: 2vw;
+    left: 2vw;
+    width: 4vw;
+    height: 4vw;
+    border-radius: 50%;
+}
+.subtitle {
+    position: absolute;
+    bottom: 5vw;
+    width: 80vw;
+    color: white;
+    text-align: center;
+    font-size: clamp(16px, 2vw, 24px);;
+    text-shadow: 0px 0px 5px black;
+}
+.red {
+    background: red;
+}
+.green {
+    background: green;
+}
+.face-rectangle { 
+    position: absolute; 
+    border: 1px solid red; 
+    pointer-events: none; 
+}
+canvas { 
+    position: absolute; 
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%; 
+}

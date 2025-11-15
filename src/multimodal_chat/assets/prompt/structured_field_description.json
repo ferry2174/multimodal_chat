@@ -1,0 +1,87 @@
+[
+    {
+        "name": "age",
+        "type": "int",
+        "question": "How old is the user?",
+        "default": -1,
+        "conversation_index": 1
+    },
+    {
+        "name": "occupation",
+        "type": "string",
+        "question": "What is the user's occupation?",
+        "default": "None",
+        "conversation_index": 2
+    },
+    {
+        "name": "income",
+        "type": "string",
+        "question": "What is the approximate monthly income of the user?",
+        "default": "None",
+        "conversation_index": 3,
+        "prompt": "Display using 'digital currency', with the default unit being RMB. If the user answers' other currency ', use the identifier of the other currency instead."
+    },
+    {
+        "name": "applied",
+        "type": "enumeration",
+        "question": "Has the user ever applied for a loan?",
+        "default": "No",
+        "conversation_index": 4,
+        "enum": ["Yes", "No"]
+    },
+    {
+        "name": "purpose",
+        "type": "list",
+        "question": "What is the purpose of the user's loan?",
+        "default": "None",
+        "conversation_index": 5
+    },
+    {
+        "name": "loan_amount",
+        "type": "string",
+        "question": "What is the user's expected loan amount?",
+        "default": "None",
+        "conversation_index": 6,
+        "prompt": "The user's answer may be a number, a range, or a rough idea. If it is an exact number, provide the exact number; If it is a range, represent it in the form of '{number} - {number}'; If it is a rough number, use the form of 'probably {number}'"
+    },
+    {
+        "name": "loan_term",
+        "type": "string",
+        "question": "What is the expected loan term for the user?",
+        "default": "None",
+        "conversation_index": 7,
+        "prompt": "Decompose the user's response into two parts: numerical value and time unit, and then express them in the form of {numerical value} {time unit}"
+    },
+    {
+        "name": "loan_choice",
+        "type": "list",
+        "question": "What are the main factors that affect users' choice of loan products?",
+        "default": "None",
+        "conversation_index": 8,
+        "prompt": "Summarize the user's response in the following form: 1. {First point} \\ n 2. {Second point}"
+    },
+    {
+        "name": "online_or_offline",
+        "type": "enumeration",
+        "question": "Do users prefer to apply for loans online or offline?",
+        "default": "None",
+        "conversation_index": 9,
+        "enum": ["Online", "Offline", "Both"]
+    },
+    {
+        "name": "suggestions",
+        "type": "list",
+        "question": "What are the needs and suggestions of users for loan products?",
+        "default": "None",
+        "conversation_index": 10,
+        "prompt": "Summarize the user's response in the following form: 1. {First point} \\ n 2. {Second point}"
+    },
+    {
+        "name": "summary",
+        "type": "string",
+        "question": "Summary this conversation in two parts: 1 The user's approximate user group; 2. Summary of user demand for loan products.",
+        "conversation_index": -1,
+        "prompt": "The result to this requierment cannot be left blank.When describing the user group, do not repeat the data in the conversation. Provide a maximum of ten words that can describe the user profile.When describing the user's requirements for the product, provide a list data structure",
+        "default": "无法评估"
+    }
+]

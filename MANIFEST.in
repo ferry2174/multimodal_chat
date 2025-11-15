@@ -1,0 +1,10 @@
+# 包含指定文件和目录
+include src/multimodal_chat/frontend/static/*
+include src/multimodal_chat/frontend/templates/*
+include src/multimodal_chat/assets/*
+include src/multimodal_chat/gradio_demo/*
+
+# 排除不需要的文件和目录
+exclude src/multimodal_chat/cosyvoice/*
+exclude src/multimodal_chat/matcha/*
+exclude src/multimodal_chat/utilities.ipynb
